@@ -1,0 +1,11 @@
+compiled/
+doc/
+build-docs/
+*.zo
+*.dep
+*.html
+*.css
+*.js
+*.sxref
+*~
+.DS_Store
